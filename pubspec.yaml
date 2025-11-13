@@ -1,0 +1,19 @@
+name: flutter_build_hook_research
+description: Research project for Flutter 3.38 build hooks with Rust FFI
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+  flutter: ^3.35.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ffi: ^2.1.4
+  hooks: ^1.0.0
+  native_toolchain_rs: ^1.0.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  ffigen: ^20.0.0
